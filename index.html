@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="買吧商城，由妍沁國際專業營運，提供經過品質把關的健康生活選品。">
+  <title>買吧購物商城｜自然嚴選，安心生活</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="買吧商城首頁">
+      <img src="assets/maiba-logo.png" alt="買吧自然嚴選">
+      <span>買吧商城</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false">
+      <i data-lucide="menu"></i>
+    </button>
+    <nav class="site-nav" aria-label="主要導覽">
+      <a href="#products">嚴選商品</a>
+      <a href="#standards">選品標準</a>
+      <a href="#service">購物服務</a>
+      <a href="#stories">品牌影片</a>
+      <a class="nav-store" href="https://www.maiba.com.tw/Home/Visitor/Default.aspx">進入商城</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <p class="eyebrow"><span></span> MAIBA SELECT</p>
+        <h1>買吧商城</h1>
+        <p class="hero-copy">把複雜的選擇，交給專業把關。從營養補給到日常保養，為每一個家庭嚴選值得信賴的生活方案。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://www.maiba.com.tw/Home/Visitor/Default.aspx">進入商城 <i data-lucide="arrow-right"></i></a>
+          <a class="button secondary" href="#products">認識選品</a>
+        </div>
+        <div class="hero-proof" aria-label="品牌承諾">
+          <span><i data-lucide="shield-check"></i> 品質把關</span>
+          <span><i data-lucide="leaf"></i> 自然嚴選</span>
+          <span><i data-lucide="headphones"></i> 專人服務</span>
+        </div>
+      </div>
+      <img class="hero-products" src="assets/products.png" alt="買吧商城苗格格與美脈通商品">
+    </section>
+
+    <section class="trust-bar" aria-label="買吧商城服務承諾">
+      <div><strong>01</strong><span>安心來源</span><small>商品資訊清楚可查</small></div>
+      <div><strong>02</strong><span>嚴選把關</span><small>從需求出發審視選品</small></div>
+      <div><strong>03</strong><span>服務承接</span><small>購物前後皆有專人協助</small></div>
+    </section>
+
+    <section class="intro-band">
+      <div>
+        <p class="section-label">ABOUT MAIBA</p>
+        <h2>健康不是口號，是每天都能做出的好選擇</h2>
+      </div>
+      <p>買吧商城以「自然嚴選、健康生活」為核心理念，致力於為消費者精選高品質、具安心來源與實用價值的健康生活商品。</p>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="section-label">SELECTED PRODUCTS</p>
+          <h2>買吧嚴選商品</h2>
+        </div>
+        <p>商品供應、售價及最新資訊，以商城正式頁面公告為準。</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card product-miao reveal">
+          <div class="product-image"><img src="assets/miaogege.png" alt="苗格格產品包裝"></div>
+          <div class="product-content">
+            <span class="product-tag">植萃營養</span>
+            <h3>苗格格</h3>
+            <p>以日常營養補給為核心，提供簡單、規律的生活保養選擇。</p>
+            <button class="text-link video-open" type="button" data-video="assets/miaogege-web.mp4" data-title="苗格格品牌影片">觀看產品影片 <i data-lucide="play"></i></button>
+          </div>
+        </article>
+        <article class="product-card product-meimai reveal">
+          <div class="product-image"><img src="assets/meimaitong.png" alt="美脈通產品包裝"></div>
+          <div class="product-content">
+            <span class="product-tag">營養補給</span>
+            <h3>美脈通</h3>
+            <p>聚焦日常營養補充需求，產品資訊與使用方式由客服協助說明。</p>
+            <button class="text-link video-open" type="button" data-video="assets/meimaitong-web.mp4" data-title="美脈通品牌影片">觀看產品影片 <i data-lucide="play"></i></button>
+          </div>
+        </article>
+        <article class="product-card product-aurora reveal">
+          <div class="product-image"><img src="assets/aurora.png" alt="極光癒智能按摩儀"></div>
+          <div class="product-content">
+            <span class="product-tag">日常舒緩</span>
+            <h3>極光癒</h3>
+            <p>輕量可穿戴的日常按摩設備，適合居家與活動後的舒緩使用。</p>
+            <a class="text-link" href="https://www.maiba.com.tw/Home/Visitor/Default.aspx">前往商城 <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="standards-section" id="standards">
+      <div class="standards-copy">
+        <p class="section-label">OUR STANDARD</p>
+        <h2>每一項商品，都要經過清楚的選品流程</h2>
+        <p>我們重視來源、資訊與服務的一致性。公開資訊不誇大、不使用未確認承諾，並持續依正式資料更新商品內容。</p>
+        <a class="button dark" href="#service">了解購物保障</a>
+      </div>
+      <div class="standards-list">
+        <article><span>01</span><div><h3>來源確認</h3><p>確認供應來源、商品規格與必要文件。</p></div></article>
+        <article><span>02</span><div><h3>資訊檢核</h3><p>價格、內容、使用資訊以正式版本為準。</p></div></article>
+        <article><span>03</span><div><h3>服務承接</h3><p>由客服提供購物、訂單與售後協助。</p></div></article>
+      </div>
+    </section>
+
+    <section class="service-section" id="service">
+      <div class="section-heading">
+        <div><p class="section-label">SHOP WITH CONFIDENCE</p><h2>安心購物服務</h2></div>
+      </div>
+      <div class="service-grid">
+        <a href="https://www.maiba.com.tw/Home/Visitor/Default.aspx"><i data-lucide="shopping-bag"></i><h3>線上購物</h3><p>查看正式商品、售價與供應資訊。</p><span>進入商城 <i data-lucide="arrow-right"></i></span></a>
+        <a href="https://www.maiba.com.tw/Article/Member/Article.aspx?1zUo2vXi4aMHp6vVF7jcAM"><i data-lucide="package-check"></i><h3>購物須知</h3><p>付款、配送及退換貨資訊一次掌握。</p><span>查看說明 <i data-lucide="arrow-right"></i></span></a>
+        <a href="https://lin.ee/7DRoC30P"><i data-lucide="message-circle"></i><h3>LINE 客服</h3><p>商品、會員與訂單問題，由客服協助。</p><span>加入好友 <i data-lucide="arrow-right"></i></span></a>
+        <a href="tel:02-87914430"><i data-lucide="phone"></i><h3>客服專線</h3><p>週一至週五 09:00–18:00</p><span>02-87914430</span></a>
+      </div>
+    </section>
+
+    <section class="story-section" id="stories">
+      <div class="story-visual">
+        <img src="assets/yanqin-logo.png" alt="妍沁國際">
+      </div>
+      <div class="story-copy">
+        <p class="section-label">OPERATED BY YANQIN</p>
+        <h2>由妍沁國際專業營運</h2>
+        <p>我們相信，好的商品不只是被販售，而是應該經過篩選、理解與負責任地推薦。買吧商城從產品來源、成分特色、使用體驗到日常需求出發，整合健康、美麗、保養與生活相關商品，讓每一位消費者都能更輕鬆地選擇適合自己的優質產品。</p>
+        <p>買吧商城不只是一個購物平台，更是一個陪伴消費者建立健康生活方式的嚴選平台。未來，我們將持續引進更多值得信賴的商品與服務，讓健康選擇更簡單，讓美好生活更靠近。</p>
+        <button class="button outline video-open" type="button" data-video="assets/yanqin-brand-web.mp4" data-title="妍沁國際品牌影片"><i data-lucide="play"></i> 觀看品牌影片</button>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="section-heading"><div><p class="section-label">FAQ</p><h2>常見問題</h2></div></div>
+      <div class="faq-list">
+        <details><summary>如何購買商品？<i data-lucide="plus"></i></summary><p>點選「進入商城」查看商品，登入或註冊會員後即可依商城流程完成訂購。</p></details>
+        <details><summary>如何查詢訂單或物流？<i data-lucide="plus"></i></summary><p>請登入商城會員中心查詢；若需要協助，可透過官方 LINE 提供訂單編號與問題。</p></details>
+        <details><summary>商品資訊以哪裡為準？<i data-lucide="plus"></i></summary><p>售價、規格、供應狀態與活動條件均以買吧購物商城正式商品頁及最新公告為準。</p></details>
+        <details><summary>如何聯絡客服？<i data-lucide="plus"></i></summary><p>可加入官方 LINE，或於週一至週五 09:00–18:00 致電 02-87914430。</p></details>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div><p class="section-label">START SHOPPING</p><h2>從今天開始，讓選擇更簡單</h2></div>
+      <a class="button primary" href="https://www.maiba.com.tw/Home/Visitor/Default.aspx">進入買吧購物商城 <i data-lucide="arrow-right"></i></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><img src="assets/maiba-logo.png" alt="買吧自然嚴選"><div><strong>買吧商城</strong><span>買吧購物商城｜妍沁國際專業營運</span></div></div>
+    <div class="footer-info"><span>台北市內湖區民權東路六段123巷24號七樓之4</span><a href="tel:02-87914430">02-87914430</a><a href="mailto:maibastore01@gmail.com">maibastore01@gmail.com</a></div>
+    <p>© 2026 妍沁國際股份有限公司 買吧購物商城</p>
+  </footer>
+
+  <dialog class="video-dialog">
+    <div class="dialog-head"><strong class="video-title"></strong><button class="dialog-close" type="button" aria-label="關閉影片"><i data-lucide="x"></i></button></div>
+    <video controls playsinline preload="metadata"></video>
+  </dialog>
+</body>
+</html>
